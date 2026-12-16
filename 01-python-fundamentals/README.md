@@ -107,13 +107,13 @@ Run commands from the repository root directory.
 Example:
 
 ```bash
-python 01-python-fundamentals/01-variables-and-data-types/lessons/variables.py
+python 01-python-fundamentals/lessons/variables.py
 ```
 
 To run an exercise:
 
 ```bash
-python 01-python-fundamentals/01-variables-and-data-types/exercises/exercise_01_personal_profile.py
+python 01-python-fundamentals/exercises/personal_profile.py
 ```
 
 ## Key Takeaways
